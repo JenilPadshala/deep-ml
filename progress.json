@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:42:30.077Z",
+  "generated_at": "2027-01-01T15:43:24.433Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -507,9 +507,9 @@
       "url": "https://www.deep-ml.com/problems/3028",
       "path": "problems/3028-numpy-basics-ranges-with-arange-and-linspace",
       "first_solved_at": "2027-01-01T15:42:29.364Z",
-      "last_pushed_at": "2027-01-01T15:42:29.364Z",
+      "last_pushed_at": "2027-01-01T15:43:23.029Z",
       "language": "python",
-      "lines": 21
+      "lines": 19
     }
   }
 }
