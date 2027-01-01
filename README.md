@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**39** solved · 33 problems · 0 labs · 5 math · 1 intuition
+**40** solved · 34 problems · 0 labs · 5 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -30,6 +30,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Linear Regression Using Normal Equation](https://www.deep-ml.com/problems/14) | easy | 2025-04-17 | [solution](problems/0014-linear-regression-using-normal-equation) |
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2025-04-10 | [solution](problems/0001-matrix-vector-dot-product) |
 | [NumPy Basics: Create and Inspect an Array](https://www.deep-ml.com/problems/3027) | easy | 2027-01-01 | [solution](problems/3027-numpy-basics-create-and-inspect-an-array) |
+| [NumPy Basics: Ranges with arange and linspace](https://www.deep-ml.com/problems/3028) | easy | 2027-01-01 | [solution](problems/3028-numpy-basics-ranges-with-arange-and-linspace) |
 | [Poisson Distribution Probability Calculator](https://www.deep-ml.com/problems/81) | easy | 2025-04-16 | [solution](problems/0081-poisson-distribution-probability-calculator) |
 | [Random Shuffle of Dataset](https://www.deep-ml.com/problems/29) | easy | 2025-04-19 | [solution](problems/0029-random-shuffle-of-dataset) |
 | [Reshape Matrix](https://www.deep-ml.com/problems/3) | easy | 2025-04-10 | [solution](problems/0003-reshape-matrix) |

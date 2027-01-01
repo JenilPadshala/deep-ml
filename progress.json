@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:29:56.377Z",
+  "generated_at": "2027-01-01T15:42:30.077Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -497,6 +497,19 @@
       "last_pushed_at": "2027-01-01T15:29:55.197Z",
       "language": "python",
       "lines": 25
+    },
+    "problem:3028": {
+      "kind": "problem",
+      "id": "3028",
+      "title": "NumPy Basics: Ranges with arange and linspace",
+      "difficulty": "easy",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/3028",
+      "path": "problems/3028-numpy-basics-ranges-with-arange-and-linspace",
+      "first_solved_at": "2027-01-01T15:42:29.364Z",
+      "last_pushed_at": "2027-01-01T15:42:29.364Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
