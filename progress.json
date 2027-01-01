@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:43:24.433Z",
+  "generated_at": "2027-01-01T15:56:49.031Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -508,6 +508,19 @@
       "path": "problems/3028-numpy-basics-ranges-with-arange-and-linspace",
       "first_solved_at": "2027-01-01T15:42:29.364Z",
       "last_pushed_at": "2027-01-01T15:43:23.029Z",
+      "language": "python",
+      "lines": 19
+    },
+    "problem:3029": {
+      "kind": "problem",
+      "id": "3029",
+      "title": "NumPy Basics: Reshape, Flatten and Transpose",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/3029",
+      "path": "problems/3029-numpy-basics-reshape-flatten-and-transpose",
+      "first_solved_at": "2027-01-01T15:56:48.404Z",
+      "last_pushed_at": "2027-01-01T15:56:48.404Z",
       "language": "python",
       "lines": 19
     }
