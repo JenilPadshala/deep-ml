@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:56:49.031Z",
+  "generated_at": "2027-01-01T16:28:06.006Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -521,6 +521,19 @@
       "path": "problems/3029-numpy-basics-reshape-flatten-and-transpose",
       "first_solved_at": "2027-01-01T15:56:48.404Z",
       "last_pushed_at": "2027-01-01T15:56:48.404Z",
+      "language": "python",
+      "lines": 19
+    },
+    "problem:3030": {
+      "kind": "problem",
+      "id": "3030",
+      "title": "NumPy Basics: Join Arrays with concatenate and stack",
+      "difficulty": "easy",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/3030",
+      "path": "problems/3030-numpy-basics-join-arrays-with-concatenate-and-stack",
+      "first_solved_at": "2027-01-01T16:28:02.341Z",
+      "last_pushed_at": "2027-01-01T16:28:02.341Z",
       "language": "python",
       "lines": 19
     }
